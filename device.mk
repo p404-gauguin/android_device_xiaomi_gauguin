@@ -73,28 +73,7 @@ PRODUCT_PACKAGES += \
     android.hardware.soundtrigger@2.3-impl
 
 PRODUCT_PACKAGES += \
-    audio.r_submix.default \
-    audio.usb.default
-
-PRODUCT_PACKAGES += \
-    audio.primary.lito \
-    sound_trigger.primary.lito
-
-PRODUCT_PACKAGES += \
-    libaudio-resampler \
-    liba2dpoffload \
-    libbatterylistener \
-    libcomprcapture \
-    libexthwplugin \
-    libhdmiedid \
-    libhfp \
-    libqcompostprocbundle \
-    libqcomvisualizer \
-    libqcomvoiceprocessing \
-    libsndmonitor \
-    libspkrprot \
-    libssrec \
-    libvolumelistener
+    libaudio-resampler
 
 PRODUCT_PACKAGES += \
     sku_gauguin_audio_symlink
@@ -114,8 +93,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
-    frameworks/native/data/etc/android.hardware.audio.pro.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.pro.xml \
-    frameworks/native/data/etc/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml
+    frameworks/native/data/etc/android.hardware.audio.pro.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.pro.xml
 
 # Camera
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
@@ -255,6 +233,7 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 TARGET_COMMON_QTI_COMPONENTS := \
     adreno \
     alarm \
+    audio \
     av \
     bt \
     charging \
@@ -272,6 +251,8 @@ TARGET_COMMON_QTI_COMPONENTS := \
     wlan
 
 TARGET_USE_AIDL_QTI_BT_AUDIO := true
+
+TARGET_USES_CUSTOM_AUDIO_CONFIGS := true
 
 TARGET_DISABLE_C2_CODEC := false
 
