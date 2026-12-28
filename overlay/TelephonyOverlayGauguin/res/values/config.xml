@@ -15,7 +15,4 @@
 
     <!-- Whether or not to support RCS User Capability Exchange -->
     <bool name="config_rcs_user_capability_exchange_enabled">false</bool>
-
-    <!-- The package name for the vendor implementation of the GBA service. -->
-    <string name="config_gba_package" translatable="false"/>
 </resources>
