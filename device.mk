@@ -268,6 +268,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     charging \
     display \
     keymaster \
+    overlay \
     perf \
     usb \
     vibrator \
