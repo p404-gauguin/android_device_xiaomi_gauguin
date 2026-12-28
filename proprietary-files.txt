@@ -749,8 +749,6 @@ vendor/bin/npu_launcher
 vendor/lib64/libnpu.so
 
 # Media - from FP4
-system_ext/lib64/libmmosal.so|43e0618b504500c348d974426eed3b234818a744
-system_ext/lib64/libmmparser_lite.so|32cff38f557291b5e9d9e721590009095f25153d
 vendor/lib/libmmosal.so;MODULE_SUFFIX=_vendor|dd0d1a01f4934e519d86c1e43ab2cfd2cc11f524
 
 # Media C2 - from FP4

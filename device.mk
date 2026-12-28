@@ -290,6 +290,7 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 # QTI common components
 TARGET_COMMON_QTI_COMPONENTS := \
     alarm \
+    av \
     bt \
     charging \
     perf \
