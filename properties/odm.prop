@@ -42,6 +42,11 @@ vendor.audio.feature.usb_offload.enable=true
 vendor.audio.feature.vbat.enable=false
 vendor.audio.feature.wsa.enable=false
 
+# Display
+persist.sys.sf.color_mode=0
+ro.surface_flinger.set_touch_timer_ms=300
+vendor.display.comp_mask=2
+
 # Media
 ro.odm.build.media_performance_class=30
 

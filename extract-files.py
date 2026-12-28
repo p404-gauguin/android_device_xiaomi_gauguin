@@ -42,7 +42,16 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_vendor_suffix,
     (
         'libOpenCL',
+        'libqrtr',
         'libqti-perfd-client',
+        'libsdm-disp-vndapis',
+        'vendor.display.color@1.0',
+        'vendor.display.color@1.1',
+        'vendor.display.color@1.2',
+        'vendor.display.color@1.3',
+        'vendor.display.color@1.4',
+        'vendor.display.color@1.5',
+        'vendor.display.postproc@1.0',
     ): lib_fixup_remove,
 }
 
