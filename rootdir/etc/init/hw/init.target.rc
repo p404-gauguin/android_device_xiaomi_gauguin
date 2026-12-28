@@ -108,8 +108,6 @@ on boot && property:persist.vendor.usb.controller.default=*
     setprop vendor.usb.controller ${persist.vendor.usb.controller.default}
 
 on charger
-    start vendor.power_off_alarm
-
     setprop vendor.setup.power 1
 
     # keep one LITTLE and one big

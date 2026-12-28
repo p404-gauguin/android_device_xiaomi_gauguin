@@ -77,13 +77,13 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     $(DEVICE_PATH)/configs/vintf/compatibility_matrix.gnss.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
 
-DEVICE_MANIFEST_FILE := \
+DEVICE_MANIFEST_FILE += \
     $(DEVICE_PATH)/configs/vintf/manifest.xml \
     $(DEVICE_PATH)/configs/vintf/manifest-no_nfc.xml
 
 DEVICE_MANIFEST_SKUS += nfc
 DEVICE_MANIFEST_NFC_FILES := \
-    $(DEVICE_PATH)/configs/vintf/manifest.xml \
+    $(filter-out %/manifest-no_nfc.xml,$(DEVICE_MANIFEST_FILE)) \
     $(DEVICE_PATH)/configs/vintf/manifest-nfc.xml
 
 # Metadata
