@@ -25,9 +25,6 @@ TARGET_OTA_ASSERT_DEVICE := gauguin,gauguinpro,gauguininpro
 TARGET_BOOTLOADER_BOARD_NAME := gauguin
 TARGET_NO_BOOTLOADER := true
 
-# GPS
-BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
-
 # Kernel
 BOARD_KERNEL_CMDLINE := \
     androidboot.hardware=qcom \
