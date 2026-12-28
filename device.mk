@@ -261,6 +261,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     display \
     init \
     keymaster \
+    media \
     overlay \
     perf \
     qseecomd \
@@ -271,6 +272,8 @@ TARGET_COMMON_QTI_COMPONENTS := \
     wlan
 
 TARGET_USE_AIDL_QTI_BT_AUDIO := true
+
+TARGET_DISABLE_C2_CODEC := false
 
 BOARD_HAS_BT_XPAN := false
 
