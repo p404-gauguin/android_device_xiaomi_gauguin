@@ -41,11 +41,19 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.imsrtpservice@3.0',
     ): lib_fixup_vendor_suffix,
     (
+        'libGPTEE_vendor',
+        'libGPreqcancel_svc',
         'libOpenCL',
+        'libQSEEComAPI',
+        'libdiag',
+        'libminkdescriptor',
+        'libminksocket',
         'libqcbor',
         'libqrtr',
         'libqti-perfd-client',
         'libsdm-disp-vndapis',
+        'libtime_genoff',
+        'libtrustedapploader',
         'vendor.display.color@1.0',
         'vendor.display.color@1.1',
         'vendor.display.color@1.2',
@@ -53,6 +61,7 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.display.color@1.4',
         'vendor.display.color@1.5',
         'vendor.display.postproc@1.0',
+        'vendor.qti.hardware.qteeconnector@1.0',
     ): lib_fixup_remove,
 }
 
@@ -82,6 +91,8 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_unlock'),
     'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
         .sig_replace('E7 09 00 94', '1F 20 03 D5'),
+    'vendor/lib64/liboemcrypto.so': blob_fixup()
+        .replace_needed('libcpion.so', 'libcpion_gauguin.so'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
         .add_needed('libcrypto_shim.so'),
     'vendor/lib64/libdpps.so': blob_fixup()

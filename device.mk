@@ -270,6 +270,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     keymaster \
     overlay \
     perf \
+    qseecomd \
     usb \
     vibrator \
     wfd \
