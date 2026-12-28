@@ -127,9 +127,9 @@ vendor/lib64/libMIAIHDRhvx_interface.so
 vendor/lib64/libSNPE.so
 vendor/lib64/libSuperSensor.so
 vendor/lib64/libSuperSensorCPU.so
-vendor/lib64/libalCFR.so
+vendor/lib64/libalCFR.so;DISABLE_CHECKELF
 vendor/lib64/libalLDC.so
-vendor/lib64/libalhLDC.so
+vendor/lib64/libalhLDC.so;DISABLE_CHECKELF
 vendor/lib64/libanc_dc_base.so
 vendor/lib64/libbeauty_face_interface.so
 vendor/lib64/libbitmlengine.so
@@ -151,23 +151,23 @@ vendor/lib64/libmiStereoFactoryRemapLib.so
 vendor/lib64/libmiai_portraitsupernight.so;DISABLE_CHECKELF
 vendor/lib64/libmialgo_rfs.so
 vendor/lib64/libmialgo_sd.so
-vendor/lib64/libmialgo_utils.so
+vendor/lib64/libmialgo_utils.so;DISABLE_CHECKELF
 vendor/lib64/libmialgoengine.so;DISABLE_CHECKELF
-vendor/lib64/libmibokeh_712.so
-vendor/lib64/libmibokeh_845_video.so
+vendor/lib64/libmibokeh_712.so;DISABLE_CHECKELF
+vendor/lib64/libmibokeh_845_video.so;DISABLE_CHECKELF
 vendor/lib64/libmmcamera_faceproc.so
 vendor/lib64/libmmcamera_faceproc2.so
 vendor/lib64/libmpbase.so
 vendor/lib64/libnanopb.so
 vendor/lib64/libofflinelog.so
 vendor/lib64/libos.so
-vendor/lib64/libsdk_sr.so
+vendor/lib64/libsdk_sr.so;DISABLE_CHECKELF
 vendor/lib64/libsnpe_adsp.so
 vendor/lib64/libsnpe_dsp_domains.so
 vendor/lib64/libsnpe_dsp_domains_system.so
 vendor/lib64/libsnpe_dsp_domains_v2.so
 vendor/lib64/libsnpe_dsp_domains_v2_system.so
-vendor/lib64/libst_soft_isp_shared.so
+vendor/lib64/libst_soft_isp_shared.so;DISABLE_CHECKELF
 vendor/lib64/libst_sr_models.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libsymphony-cpu.so
@@ -179,7 +179,7 @@ vendor/lib64/libwa_dof.so;DISABLE_CHECKELF
 vendor/lib64/libwa_refocus.so;DISABLE_CHECKELF
 vendor/lib64/libwa_rtdof.so;DISABLE_CHECKELF
 vendor/lib64/libxmi_hdr_checker.so
-vendor/lib64/libxmi_high_dynamic_range.so
+vendor/lib64/libxmi_high_dynamic_range.so;DISABLE_CHECKELF
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Camera (CameraX)
@@ -196,15 +196,15 @@ vendor/lib64/libcamxtintlessalgo.so
 
 # Camera arcsoft
 vendor/lib64/libarcsoft_beautyshot.so
-vendor/lib64/libarcsoft_bodyslim.so
+vendor/lib64/libarcsoft_bodyslim.so;DISABLE_CHECKELF
 vendor/lib64/libarcsoft_distortion_correction.so
 vendor/lib64/libarcsoft_hdrplus_hvx_stub.so
 vendor/lib64/libarcsoft_hta.so
 vendor/lib64/libarcsoft_portrait_lighting.so
-vendor/lib64/libarcsoft_portrait_lighting_c.so
+vendor/lib64/libarcsoft_portrait_lighting_c.so;DISABLE_CHECKELF
 vendor/lib64/libarcsoft_preview_deflicker.so
-vendor/lib64/libarcsoft_super_night_raw.so
-vendor/lib64/libarcsoft_superportrait.so
+vendor/lib64/libarcsoft_super_night_raw.so;DISABLE_CHECKELF
+vendor/lib64/libarcsoft_superportrait.so;DISABLE_CHECKELF
 
 # Camera components
 vendor/lib64/camera/components/com.anc.node.realtimebokeh.so
@@ -374,12 +374,12 @@ vendor/lib/libcdsp_default_listener.so
 vendor/lib/libcdsprpc.so
 vendor/lib/libcdsprpc_system.so
 vendor/lib/libfastcvdsp_stub.so
-vendor/lib/libfastcvopt.so
+vendor/lib/libfastcvopt.so;DISABLE_CHECKELF
 vendor/lib64/libcdsp_default_listener.so
 vendor/lib64/libcdsprpc.so
 vendor/lib64/libcdsprpc_system.so
 vendor/lib64/libfastcvdsp_stub.so
-vendor/lib64/libfastcvopt.so
+vendor/lib64/libfastcvopt.so;DISABLE_CHECKELF
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
 
@@ -603,40 +603,6 @@ vendor/lib64/vendor.qti.gnss@4.2.so|7202f4a05bc0eea9d704c915582671582fe144e8
 vendor/lib64/vendor.qti.gnss@4.3-service.so|2cd7c121074d82050eb67b0ed40272632c3a3d90
 vendor/lib64/vendor.qti.gnss@4.3.so|7ce1927bce2078ebe730186a5e7e095442b7c7b3
 
-# Graphics
-vendor/lib/egl/eglSubDriverAndroid.so
-vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so
-vendor/lib/egl/libGLESv1_CM_adreno.so
-vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so
-vendor/lib/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib/libq3dtools_adreno.so
-vendor/lib/egl/libq3dtools_esx.so
-vendor/lib/libC2D2.so
-vendor/lib/libCB.so
-vendor/lib/libOpenCL.so
-vendor/lib/libVkLayer_q3dtools.so
-vendor/lib/libadreno_utils.so
-vendor/lib/libc2d30_bltlib.so
-vendor/lib/libgpudataproducer.so
-vendor/lib/libgsl.so
-vendor/lib/libllvm-glnext.so
-vendor/lib/libllvm-qcom.so
-vendor/lib64/egl/eglSubDriverAndroid.so
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so
-vendor/lib64/egl/libGLESv1_CM_adreno.so
-vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so
-vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so
-vendor/lib64/egl/libq3dtools_esx.so
-vendor/lib64/libC2D2.so
-vendor/lib64/libCB.so
-vendor/lib64/libOpenCL.so
-vendor/lib64/libVkLayer_q3dtools.so
-vendor/lib64/libadreno_utils.so
-vendor/lib64/libc2d30_bltlib.so
-vendor/lib64/libgpudataproducer.so
-vendor/lib64/libgsl.so
-vendor/lib64/libllvm-glnext.so
-vendor/lib64/libllvm-qcom.so
-
 # Graphics (Adreno Firmware)
 vendor/firmware/a615_zap.b00
 vendor/firmware/a615_zap.b01
@@ -645,10 +611,6 @@ vendor/firmware/a615_zap.elf
 vendor/firmware/a615_zap.mdt
 vendor/firmware/a619_gmu.bin
 vendor/firmware/a630_sqe.fw
-
-# Graphics (Vulkan)
-vendor/lib/hw/vulkan.adreno.so
-vendor/lib64/hw/vulkan.adreno.so
 
 # HotwordEnrollment
 product/priv-app/HotwordEnrollmentOKGoogleHEXAGON/HotwordEnrollmentOKGoogleHEXAGON.apk
