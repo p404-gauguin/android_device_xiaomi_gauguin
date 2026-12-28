@@ -35,9 +35,6 @@
 # Persist subsystem
 /mnt/vendor/persist/subsys(/.*)?                                        u:object_r:vendor_persist_subsys_file:s0
 
-# Radio
-/vendor/bin/init\.radio\.sh                                             u:object_r:init_radio_exec:s0
-
 # Sysfs (Wakeup)
 /sys/devices/virtual/input/input[0-9]+/wakeup[0-9]+(/.*)?               u:object_r:sysfs_wakeup:s0
 
