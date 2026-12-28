@@ -13,7 +13,6 @@ persist.data.netmgrd.qos.enable=true
 ro.vendor.use_data_netmgrd=true
 
 # Display
-debug.sf.enable_hwc_vds=1
 qemu.sf.lcd_density=440
 
 # FUSE passthrough

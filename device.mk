@@ -273,6 +273,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     perf \
     usb \
     vibrator \
+    wfd \
     wlan
 
 TARGET_USE_AIDL_QTI_BT_AUDIO := true
