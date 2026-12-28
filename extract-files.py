@@ -42,6 +42,7 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_vendor_suffix,
     (
         'libOpenCL',
+        'libqcbor',
         'libqrtr',
         'libqti-perfd-client',
         'libsdm-disp-vndapis',

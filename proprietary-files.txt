@@ -501,7 +501,7 @@ vendor/lib64/libStDrvInt.so
 vendor/lib64/libcpion.so
 vendor/lib64/libdrmfs.so
 vendor/lib64/libdrmtime.so
-vendor/lib64/libminkdescriptor.so
+vendor/lib64/libminkdescriptor.so;DISABLE_CHECKELF
 vendor/lib64/libops.so
 vendor/lib64/libqisl.so
 vendor/lib64/librpmb.so
@@ -544,11 +544,6 @@ vendor/etc/init.qti.fm.sh
 vendor/etc/init/init.qti.fm.rc
 vendor/lib64/hw/vendor.qti.hardware.fm@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_vendor
-
-# Gatekeeper
-vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
-vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
-vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss@2.1-service-qti
@@ -686,15 +681,6 @@ vendor/firmware/lagoon_ipa_fws.mdt
 # IRQ balance
 vendor/etc/msm_irqbalance.conf
 
-# Keymaster
-vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
-vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc
-vendor/lib64/libkeymasterdeviceutils.so
-vendor/lib64/libkeymasterprovision.so
-vendor/lib64/libkeymasterutils.so
-vendor/lib64/libqcbor.so
-vendor/lib64/libqtikeymaster4.so
-
 # Listen
 vendor/lib/libcapiv2svacnn.so
 vendor/lib/libcapiv2svarnn.so
@@ -812,7 +798,7 @@ vendor/bin/qti
 vendor/bin/rmt_storage
 vendor/bin/shsusrd
 vendor/bin/ssgqmigd
-vendor/bin/ssgtzd
+vendor/bin/ssgtzd;DISABLE_CHECKELF
 vendor/bin/tftp_server;DISABLE_CHECKELF
 vendor/etc/data/dsi_config.xml;FIX_XML
 vendor/etc/data/netmgr_config.xml;FIX_XML
@@ -1055,5 +1041,5 @@ vendor/bin/hw/android.hardware.drm@1.3-service.widevine
 vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml
 vendor/lib64/liboemcrypto.so
-vendor/lib64/libtrustedapploader.so
+vendor/lib64/libtrustedapploader.so;DISABLE_CHECKELF
 vendor/lib64/libwvhidl.so

@@ -52,7 +52,7 @@ on init
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
     start vendor.qseecomd
-    start keymaster-4-0
+    start vendor.keymaster-4-1
 
     # bring back all cores
     write /sys/devices/system/cpu/cpu0/online 1
