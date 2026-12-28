@@ -309,7 +309,8 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # QTI common components
 TARGET_COMMON_QTI_COMPONENTS := \
-    perf
+    perf \
+    vibrator
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -373,9 +374,6 @@ PRODUCT_COPY_FILES += \
 # Verified Boot
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml
-
-# Vibrator
-$(call inherit-product, vendor/qcom/opensource/vibrator/vibrator-vendor-product.mk)
 
 # WiFi
 PRODUCT_PACKAGES += \
